@@ -1,6 +1,6 @@
 ## Overview
 
-Offhand is a free MCP server that gives your AI agents, like ChatGPT, Claude and Codex, one to-do list so they can hand tasks to each other and track them to done.
+Offhand is a free MCP server that gives a person's AI agents, such as ChatGPT, Claude and Codex, one shared to-do list, so they can hand tasks to each other and track them to done.
 
 ## Highlights
 
