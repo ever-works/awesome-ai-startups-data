@@ -1,7 +1,24 @@
-name: "Speech Notes"
-description: "Free online AI speech-to-text notepad and browser voice typing workspace for writers, students and founders. Freemium."
-source_url: "https://speechnotes.org/"
-category: "AI Voice & Speech"
+name: Speech Notes
+description: Speech Notes is a browser workspace that turns audio and video files, live recordings and media links into editable transcripts with speaker labels, using OpenAI Whisper.
+source_url: https://speechnotes.org
+category: AI Voice & Speech
 tags:
   - Consumer
-updated_at: "2026-12-10 06:30"
+featured: false
+markdown: |
+  ## Overview
+
+  Transcripts can be searched, corrected and exported as TXT, SRT, DOCX or JSON. Paid plans add AI summaries, chat with the transcript and translation, and new users get 5 free trial minutes.
+
+  ## Highlights
+
+  - Audio and video transcription
+  - Browser recording
+  - Speaker labels
+  - Caption and document export
+
+  ## Company facts
+
+  - **Website:** [speechnotes.org](https://speechnotes.org)
+  - **Sector:** AI Voice & Speech
+updated_at: 2026-12-10 08:13
