@@ -1,0 +1,12 @@
+name: "Muart API"
+description: "Unified OpenAI-compatible multimodal AI API gateway and MCP server for developers and AI agents. Freemium: 10 free credits after email verify, then pay-once packs from $10."
+source_url: "https://muart.ai/"
+category: "AI Developer Platforms & APIs"
+tags:
+  - "API"
+    - "MCP"
+      - "multimodal"
+        - "image generation"
+          - "video generation"
+          updated_at: "2026-12-13 12:01"
+          
