@@ -1,0 +1,24 @@
+name: Wafer
+description: Wafer is an inference cloud that runs open models and serves them through a serverless API billed per token.
+source_url: https://www.wafer.ai
+category: AI Infrastructure & Compute
+tags:
+  - API
+  - B2B
+featured: false
+markdown: |
+  ## Overview
+
+  It serves open models such as GLM-5.3, Kimi K3, DeepSeek V4.1 Flash and Qwen3.8 27B through OpenAI-compatible and Anthropic-compatible endpoints, with zero data retention by default.
+
+  ## Highlights
+
+  - Serverless inference billed per token
+  - Reserved Throughput in tokens per minute
+  - Zero data retention by default
+
+  ## Company facts
+
+  - **Website:** [wafer.ai](https://www.wafer.ai)
+  - **Sector:** AI Infrastructure & Compute
+updated_at: 2026-12-23 00:00
