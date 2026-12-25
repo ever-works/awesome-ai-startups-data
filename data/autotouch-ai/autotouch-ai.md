@@ -1,10 +1,16 @@
-## Pricing
+## Overview
 
-Paid plans with 50 free trial credits and an interactive demo (no credit card required). Starter is $299/mo (1 seat, no seat minimum, 5,000 credits), Growth starts at $599/mo (2 seats, 12,000 credits), and Enterprise is custom.
+Research Tables build lists of people and companies and look up contact data through five providers in turn. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval.
 
-## Links
+There are 50 free credits to try it. Starter is $299 a month for one seat and Growth starts at $599 a month for two. Attio and HubSpot sync is an add-on on Growth, included in Enterprise.
 
-- Website: <https://www.autotouch.ai/>
-- Documentation: <https://www.autotouch.ai/docs>
-- Parallel Dialer: <https://www.autotouch.ai/product/parallel-dialer>
-- GitHub & MCP Server: <https://github.com/Autotouch-AI/autotouch-mcp>
+## Highlights
+
+- Lead lists with email and mobile lookup
+- Dialer that calls up to six lines at once
+- MCP server for AI assistants
+
+## Company facts
+
+- **Website:** [autotouch.ai](https://www.autotouch.ai/)
+- **Sector:** AI for Sales & Revenue
