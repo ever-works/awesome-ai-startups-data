@@ -1,5 +1,5 @@
 name: MartLLM
-description: MartLLM is an API marketplace for text, image, video and audio AI models, accessed with one key and supplied by independent sellers.
+description: MartLLM is a marketplace for AI models, where one key reaches more than 1,300 chat, image, video, speech and music models supplied by independent sellers and partner providers.
 source_url: https://martllm.com
 category: AI Developer Platforms & APIs
 tags:
@@ -16,13 +16,16 @@ collections:
 markdown: |
   ## Overview
 
-  Failed jobs are not billed and credit does not expire. One video route covers several models such as Veo, Kling and Seedance.
+  Requests use the OpenAI or Anthropic format, so an existing client works by changing the base URL. An MCP server gives agents `get_model`, `list_models` and `quote`, which prices a request before it runs.
+
+  Calls are paid from a prepaid balance, from a $5 top-up, and adding credit costs 5.5% plus $0.50, less at higher account ranks. There is no free tier. Failed requests are not billed and credit does not expire.
 
   ## Highlights
 
-  - Multi-model API
-  - Video generation route
-  - Prepaid credit
+  - One key for all models
+  - MCP server with a quote tool
+  - OpenAI and Anthropic request formats
+  - Spend limits per key
 
   ## Company facts
 
@@ -30,4 +33,4 @@ markdown: |
   - **Sector:** AI Developer Platforms & APIs
   - **Headquarters:** Wilmington, United States
   - **Founded:** 2026
-updated_at: 2026-12-07 17:45
+updated_at: 2026-12-25 08:09
