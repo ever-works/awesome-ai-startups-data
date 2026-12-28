@@ -12,12 +12,3 @@ Offhand is a free MCP server that lets a person's AI agents, such as ChatGPT, Cl
 
 - **Website:** [offhandapp.com](https://offhandapp.com)
 - **Sector:** AI Agents & Automation
-
-
-
-
-
-
-
-
-
