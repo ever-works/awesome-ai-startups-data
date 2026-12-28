@@ -1,25 +1,22 @@
 ## Overview
 
-Face Dossier is an independent, privacy-first, browser-first attractiveness test and personal styling guide for adults aged 18 and over. It helps people understand how their face is proportioned and turns those observations into practical direction for hair, glasses, color and a haircut brief. It is a non-medical styling and proportion guide, not a diagnosis or a promise of attractiveness.
+Face Dossier is a face proportion test and styling guide for adults aged 18 and over. It measures a photo in the browser and turns the result into suggestions for hair, glasses and colors, with a haircut brief for a barber or stylist. It gives no medical advice and does not suggest surgery or injections.
 
-The free experience runs locally in the browser across eight tools: face shape detector, canthal tilt test, golden ratio calculator, facial symmetry test, eye shape test, jawline test, hairstyle finder and 12-season color analysis. No photo upload, account or sign-up is required for the free tools. Measurements and face points stay on the user's device and are gone when the tab closes.
+Eight free tools run in the browser: face shape detector, canthal tilt test, golden ratio calculator, facial symmetry test, eye shape test, jawline test, hairstyle finder and 12-season color analysis. They need no sign-up, and the photo is not uploaded.
 
 ## Highlights
 
-- Eight free browser tools covering face shape, proportions, eye shape, jawline, hairstyles and seasonal color
-- No photo upload, account or sign-up for the free tools
-- Free test gives measurements drawn on the photo, runner-up face shapes, three haircut directions and a haircut brief for a barber or stylist
-- Practical styling guidance connects face shape and color insights to everyday grooming and wardrobe choices
-- Privacy-first local workflow for the free tools; a share card leaves out the face and score
-- Independent and non-medical, intended for adults 18 and over
+- 12 measurements drawn on the photo, with the runner-up face shapes
+- Three haircut suggestions and a brief for a barber or stylist in the free test
+- Haircut and hair color previews on the user's own photo in the Complete dossier
 
 ## Pricing
 
-The browser tools and measurement are free with no credit card required. Optional full styling dossiers are one-time purchases: Compact for $4.99 and Complete for $12.99. They never renew and there is no subscription.
+The browser tools are free. Dossiers are one-time purchases: Compact for $4.99 and Complete for $12.99. The Compact dossier uploads no photo. The Complete one asks first, then sends the photo to an image service for the previews; the site says that copy is deleted within 24 hours.
 
 ## Company facts
 
 - **Website:** [facedossier.com](https://facedossier.com)
 - **Sector:** AI Design & 3D
-- **Pricing:** Freemium, eight free browser tools and optional one-time dossiers at $4.99 or $12.99
-- **Best for:** Adults 18+ exploring facial proportions, hairstyles, glasses and personal color
+- **Pricing:** Freemium
+- **Best for:** Adults planning a haircut, glasses or colors
