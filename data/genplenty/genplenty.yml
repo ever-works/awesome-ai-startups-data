@@ -1,0 +1,8 @@
+name: "GenPlenty"
+description: "Create short product videos from still images and text prompts, with an estimate of the generation cost in credits."
+source_url: "https://genplenty.com/"
+category: "AI Video"
+tags: ["B2B"]
+featured: false
+markdown: "## Overview\n\nGenPlenty is a browser-based image and video service operated by Creative Value Technology Limited. A marketing team can use an existing product photo as the first frame of a clip, then describe subject or camera motion in text.\n\n## Workflow\n\nChoose a model, duration and resolution to see the estimated credit cost. A team can adjust the settings before starting the render.\n\n## Company facts\n\n- Sector: AI Video\n- [Operator and terms](https://genplenty.com/terms)\n- [GenPlenty](https://genplenty.com/)\n"
+updated_at: "2027-01-02 10:14"
