@@ -1,4 +1,4 @@
-name: "Mooncatcher Wire"
+name: "Moon Catcher Wire"
 description: "Free live crypto news wire that uses AI to rank stories by market impact, with a daily blog, Signals, and a read-only MCP server for AI agents."
 source_url: "https://www.mooncatcherwire.com"
 category: "AI for Finance & Insurance"
@@ -6,5 +6,5 @@ tags:
   - "Consumer"
   - "API"
 icon_url: "https://www.mooncatcherwire.com/icon-512.png"
-markdown: "## Overview\n\nMooncatcher Wire is a free live crypto news wire that uses AI to score and rank stories by sentiment and market impact. It also publishes a daily blog and Signals.\n\n## Highlights\n\n- Live crypto news from dozens of publishers, ranked by market impact\n- Daily blog, Signals, and RSS feeds\n- Free remote read-only MCP server with 15 tools and no API key required\n\n## Company facts\n\n- **Website:** [mooncatcherwire.com](https://www.mooncatcherwire.com)\n- **Publisher:** TEA Core\n- **Sector:** AI for Finance & Insurance"
+markdown: "## Overview\n\nMoon Catcher Wire is a free live crypto news wire that uses AI to score and rank stories by sentiment and market impact. It also publishes a daily blog and Signals, a beta page of Bitcoin chart readings that gives no buy or sell advice.\n\n## Highlights\n\n- Live crypto news from publishers' public feeds, ranked by market impact\n- Daily blog, Signals, and RSS feeds\n- Free remote read-only MCP server with 15 tools and no API key required\n\n## Company facts\n\n- **Website:** [mooncatcherwire.com](https://www.mooncatcherwire.com)\n- **Publisher:** TEA Core\n- **Sector:** AI for Finance & Insurance"
 updated_at: "2027-01-02 01:48"
